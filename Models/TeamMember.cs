@@ -4,7 +4,7 @@ namespace Group2_FinalProject_API.Models
     public enum YearInProgram 
     {
         Freshman,
-        Sophmore,
+        Sophomore,
         Junior,
         Senior,
         Graduate

@@ -11,7 +11,7 @@ namespace Group2_FinalProject_API.Models
     {
         public int Id { get; set; }
 
-        public MealOfTheDay FavoriteMealOfTheDAy { get; set; }
+        public MealOfTheDay FavoriteMealOfTheDay { get; set; }
 
         [Required, MaxLength(100)]
         public string MealDescription { get; set; } = string.Empty;

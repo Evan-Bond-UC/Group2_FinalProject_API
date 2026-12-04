@@ -9,7 +9,7 @@ namespace Group2_FinalProject_API.Models
         public string HobbyName { get; set; } = string.Empty;
 
         [MaxLength(200)]
-        public string HobbyDescription { get; set;} = string.Empty;
+        public string HobbyCategory { get; set;} = string.Empty;
 
         public int HoursPerWeek { get; set; }
 
