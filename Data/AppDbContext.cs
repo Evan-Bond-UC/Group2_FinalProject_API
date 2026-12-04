@@ -29,7 +29,7 @@ namespace Group2_FinalProject_API.Data
             // TeamMembers 
             modelBuilder.Entity<TeamMember>().HasData(
                 new TeamMember { Id = 1, FullName = "Ryan Griffin", Birthdate = new DateTime(2001, 8, 10), CollegeProgram = "Game Development and Simulation", YearInProgram = YearInProgram.Junior },
-                new TeamMember { Id = 2, FullName = "John Smith", Birthdate = new DateTime(2005, 12, 6), CollegeProgram = "Computer Science", YearInProgram = YearInProgram.Freshman },
+                new TeamMember { Id = 2, FullName = "Brody Gehring", Birthdate = new DateTime(2006, 5, 31), CollegeProgram = "Information Technology", YearInProgram = YearInProgram.Sophomore },
                 new TeamMember { Id = 3, FullName = "Billy Club", Birthdate = new DateTime(2002, 2, 12), CollegeProgram = "Software Development", YearInProgram = YearInProgram.Sophomore},
                 new TeamMember { Id = 4, FullName = "Betty Clair", Birthdate = new DateTime(2003, 3, 4), CollegeProgram = "Information Technology", YearInProgram = YearInProgram.Senior }
                 // Add your information to the data below just follow the format above
