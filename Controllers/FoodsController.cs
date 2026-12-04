@@ -79,7 +79,7 @@ namespace Group2_FinalProject_API.Controllers
                 return NotFound();
             }
 
-            _context.Foods.Remove(Food);
+            _context.Foods.Remove(food);
             await _context.SaveChangesAsync();
 
             return NoContent();
