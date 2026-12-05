@@ -330,6 +330,22 @@ namespace Group2_FinalProject_API.Migrations
                             CollegeProgram = "Information Technology",
                             FullName = "Betty Clair",
                             YearInProgram = "Senior"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Birthdate = new DateTime(2000, 7, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "Information Technology",
+                            FullName = "Evan Bond",
+                            YearInProgram = "Sophomore"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Birthdate = new DateTime(2004, 9, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "Cybersecurity",
+                            FullName = "Jordan Lee",
+                            YearInProgram = "Freshman"
                         });
                 });
 #pragma warning restore 612, 618

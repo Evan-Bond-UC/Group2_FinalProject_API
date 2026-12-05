@@ -8,11 +8,11 @@ namespace Group2_FinalProject_API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class FoodsControler : ControllerBase
+    public class FoodsController : ControllerBase
     {
         private readonly AppDbContext _context;
 
-        public FoodsControler(AppDbContext context)
+        public FoodsController(AppDbContext context)
         {
             _context = context;
         }
